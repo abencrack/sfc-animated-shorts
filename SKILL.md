@@ -1,13 +1,13 @@
 ---
-name: sfc-english-short
-description: Make a ~30-45 s vertical (9:16) educational English Short for hispanohablantes under "SFC English" using Three.js inside Remotion, with clean geometric editorial visuals inspired by "En Pocas Palabras – Kurzgesagt" adapted to SFC English's palette, focused English vocabulary/phrase/usage callouts, and voice narration. Use when the user asks for an SFC English Short or says "use the sfc-english-short skill".
+name: sfc-animated-shorts
+description: Make a ~30-45 s vertical (9:16) educational English Short for hispanohablantes under "SFC English" using Three.js inside Remotion, with clean geometric editorial visuals inspired by "En Pocas Palabras – Kurzgesagt" adapted to SFC English's palette, focused English vocabulary/phrase/usage callouts, and voice narration. Use when the user asks for an SFC English Short or says "use the sfc-animated-shorts skill".
 ---
 
 # SFC English Short (Three.js + Remotion)
 
 Vertical 9:16 educational Shorts (1080x1920 or 1440x2560, 30 fps, ~30-45 s) for **SFC English**, designed to teach practical English to Spanish-speaking learners with clean geometric editorial visuals inspired by _En Pocas Palabras – Kurzgesagt_.
 
-- Skill folder: `~/.claude/skills/sfc-english-short/`
+- Skill folder: `~/.claude/skills/sfc-animated-shorts/`
 - Working projects: `C:\SFCenglish-Videos\shorts\` (horizontal videos go in `C:\SFCenglish-Videos\horizontales\`)
 - Style guide: `references/STYLE_BIBLE.md`
 - Starting code: `templates/short/`, the finished SFC English Short `alto-nivel-ingles`
@@ -109,8 +109,8 @@ Nothing is random and nothing is downloaded: `audio/mix.py` synthesizes music an
 Required last step of every video, only once the user has said the **final video** is approved (delivering it, or approving the script or stills, is not enough). Approval covers this cleanup; no need to ask again.
 
 ```
-python -X utf8 ~/.claude/skills/sfc-english-short/scripts/limpiar.py "C:/SFCenglish-Videos/shorts/<slug>"            # list only
-python -X utf8 ~/.claude/skills/sfc-english-short/scripts/limpiar.py "C:/SFCenglish-Videos/shorts/<slug>" --borrar   # delete
+python -X utf8 ~/.claude/skills/sfc-animated-shorts/scripts/limpiar.py "C:/SFCenglish-Videos/shorts/<slug>"            # list only
+python -X utf8 ~/.claude/skills/sfc-animated-shorts/scripts/limpiar.py "C:/SFCenglish-Videos/shorts/<slug>" --borrar   # delete
 ```
 
 1. Run the list first and read it. If it shows anything that is not a cache, temporary file, QA review or test image, stop and ask.
